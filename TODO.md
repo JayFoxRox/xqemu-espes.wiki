@@ -12,13 +12,8 @@
     -get audio working!
       -apu dsp
         -"Parthus MediaStream" DSP core "DSP2410"
-          -like Motorola DSP56362 (dev DSP56362EVM) ?
+          -like Motorola DSP56362 ?
           -not quite, dma stuff different
-        -acronyms: :/
-          SSL: Stream Segment ???
-          SGE: Scatter Gather Entry
-          PRD: 
-          RM: 
         -use mame's interpreter. maybe fast enough?
 
     -xpad
