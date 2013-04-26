@@ -10,7 +10,7 @@ It's complicated! See FK's [excellent writeup](https://docs.google.com/document/
 
 ## Run XQEMU
 
-XQEMU is a Low-Level Emulator, So you need to find a copy of the stuff the Xbox runs when it turns on:
+XQEMU is a Low-Level Emulator, so you need to find a copy of the stuff the Xbox runs when it turns on:
 
 * Xbox MCP-X boot rom
 * Xbox 1.0 compatible bios (3944, 4034, 4036 or 4627)
