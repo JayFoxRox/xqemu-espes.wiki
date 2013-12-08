@@ -7,6 +7,7 @@
       -implement hardware T&L stuff
       -fog
       -texture sampling modes
+      -need threaded puller
       -nv2a PIO stuff so xbox-linux boots?
       -fix /all/ the bugs!
 
@@ -28,6 +29,7 @@
     -current random bugs!
       -bootup animation multisampling tries to draw from a swizzled framebuffer?
       -always kicked to dashboard since cmos stuff is broken?
+      -nv2a context switching race condition
 
     -fix xpad
     -fatx/xiso virtual block devices
