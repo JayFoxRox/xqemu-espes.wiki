@@ -1,6 +1,6 @@
 Currently working on:
 
-[branch dvdx2] (PRIVATE!)
+\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
 
