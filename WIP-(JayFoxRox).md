@@ -1,10 +1,17 @@
 ## Currently working on:
 
 ###\[branch inline-buffer\]
-- proper inline buffers to fix Halo
+- proper inline buffers to fix Halo [Done]
+- short types [Untested]
 
 ###\[branch lighting\]
 - Basic Lighting
+
+###\[branch renderstates\]
+- Cull face [Done, untested]
+- Front-face select [Done, untested]
+- Polygon modes [Done, untested]
+- Point size + params + point smooth [TODO]
 
 ###\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
@@ -12,7 +19,6 @@
 
 ## Queue:
 
-- More Regs: { cull face + enable, Point size + params + point smooth, front + back modes (wireframe etc), .. }
 - Better skinning
 - Move fixed function to nv2a_vsh.c file or something
 - Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
