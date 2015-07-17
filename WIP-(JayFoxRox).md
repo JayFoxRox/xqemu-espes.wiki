@@ -1,16 +1,16 @@
-Currently working on:
+## Currently working on:
 
-\[branch inline-buffer\]
+###\[branch inline-buffer\]
 - proper inline buffers to fix Halo
 
-\[branch lighting\]
+###\[branch lighting\]
 - Basic Lighting
 
-\[branch dvdx2\] (PRIVATE!)
+###\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
 
-Queue:
+## Queue:
 
 - More Regs: { cull face + enable, Point size + params + point smooth, front + back modes (wireframe etc), .. }
 - Better skinning
@@ -20,7 +20,7 @@ Queue:
 - Better dirty flag management
 - rewrite PSH code to be more like VSH code
 
-Interesting bugs:
+## Interesting bugs:
 
 - Revolt menu black
 - DOA3 has broken texture in menu
