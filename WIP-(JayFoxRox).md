@@ -21,6 +21,8 @@ Queue:
 - rewrite PSH code to be more like VSH code
 
 Interesting bugs:
+
 - Revolt menu black
 - DOA3 has broken texture in menu
 - Oddworld: Munch Od. is VERY slow
+- Chase: Hollywood Stunt Driver draws on top of Xbox logo
