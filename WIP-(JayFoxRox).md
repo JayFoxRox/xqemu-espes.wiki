@@ -1,5 +1,8 @@
 ## Currently working on:
 
+###\[xbox\]
+- Combination of below features applied to espes:xbox or just a copy of espes:xbox
+
 ###\[branch inline-buffer\]
 - proper inline buffers to fix Halo [Done]
 - short types [Untested]
@@ -18,6 +21,9 @@
 
 ###\[branch clear\]
 - Work on MASHED clear bugs
+
+###\[branch nv2a-replay\] (OUTDATED!)
+- GPU access recording + playback
 
 ###\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
