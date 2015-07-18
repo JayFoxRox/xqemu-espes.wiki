@@ -13,9 +13,20 @@
 - Polygon modes [Done, untested]
 - Point size + params + point smooth [TODO]
 
+###\[branch window-clip\]
+- Make Revolt work
+
+###\[branch clear\]
+- Work on MASHED clear bugs
+
 ###\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
+
+## Notes:
+
+###\[branch hacks\]
+- Some attempts to improve the PSH and get rid of GL3 bugs
 
 ## Queue:
 
@@ -28,7 +39,7 @@
 
 ## Interesting bugs:
 
-- Revolt menu black
+- Revolt menu black [related to window-clip probably]
 - DOA3 has broken texture in menu
 - Oddworld: Munch Od. is VERY slow
 - Chase: Hollywood Stunt Driver draws on top of Xbox logo
