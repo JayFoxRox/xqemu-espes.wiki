@@ -1,6 +1,6 @@
 ## Currently working on:
 
-###\[xbox\]
+###\[branch xbox\]
 - Combination of below features applied to espes:xbox or just a copy of espes:xbox
 
 ###\[branch inline-buffer\]
@@ -22,17 +22,15 @@
 ###\[branch clear\]
 - Work on MASHED clear bugs
 
+###\[branch hacks\]
+- Some attempts to improve the PSH and get rid of GL3 bugs
+
 ###\[branch nv2a-replay\] (OUTDATED!)
 - GPU access recording + playback
 
 ###\[branch dvdx2\] (PRIVATE!)
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
-
-## Notes:
-
-###\[branch hacks\]
-- Some attempts to improve the PSH and get rid of GL3 bugs
 
 ## Queue:
 
