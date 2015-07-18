@@ -20,7 +20,7 @@
 - Make Revolt work
 
 ###\[branch clear\]
-- Work on MASHED clear bugs
+- Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
 
 ###\[branch hacks\]
 - Some attempts to improve the PSH and get rid of GL3 bugs
@@ -36,7 +36,6 @@
 
 - Better skinning
 - Move fixed function to nv2a_vsh.c file or something
-- Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
 - AntiAliasing work
 - Better dirty flag management
 - rewrite PSH code to be more like VSH code
