@@ -3,12 +3,11 @@
 ###\[branch xbox\]
 - Combination of below features applied to espes:xbox or just a copy of espes:xbox
 
-###\[branch inline-buffer\]
-- proper inline buffers to fix Halo [Done]
-- short types [Untested]
-
 ###\[branch lighting\]
 - Basic Lighting
+
+###\[branch fog\]
+- Fog states [Setters ready, fog not implemented]
 
 ###\[branch renderstates\]
 - Cull face [Done, untested]
@@ -16,16 +15,18 @@
 - Polygon modes [Done, untested]
 - Point size + params + point smooth [TODO]
 
-###\[branch window-clip\]
+###\[branch hacks\]
+- Some attempts to improve the PSH and get rid of GL3 bugs
+- Also where stashed changes go
+
+###\[branch window-clip\] (PAUSED!)
 - Make Revolt work
 
 ###\[branch clear\]
 - Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
+- Faster clear by avoiding framebuffer upload on clear
 
-###\[branch hacks\]
-- Some attempts to improve the PSH and get rid of GL3 bugs
-
-###\[branch nv2a-replay\] (OUTDATED!)
+###\[branch nv2a-replay\] (PAUSED! OUTDATED!)
 - GPU access recording + playback
 
 ###\[branch dvdx2\] (PRIVATE!)
