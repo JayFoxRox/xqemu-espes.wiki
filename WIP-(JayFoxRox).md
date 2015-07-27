@@ -12,7 +12,6 @@
 - Cull face [Done, untested]
 - Front-face select [Done, untested]
 - Polygon modes [Done, untested]
-- Point size + params + point smooth [TODO]
 
 ###\[branch hacks\]
 - Some attempts to improve the PSH and get rid of GL3 bugs
@@ -34,6 +33,7 @@
 
 ## Queue:
 
+- Point size + params + point smooth
 - Better skinning
 - Move fixed function to nv2a_vsh.c file or something
 - AntiAliasing work
