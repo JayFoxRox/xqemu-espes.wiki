@@ -1,13 +1,12 @@
 ## Currently working on:
 
-###\[branch xbox\]
-- Combination of below features applied to espes:xbox or just a copy of espes:xbox
-
 ###\[branch lighting\]
 - Basic Lighting
 
 ###\[branch fog\]
-- Fog states [Setters ready, fog not implemented]
+- Fog states [done]
+- VP and FFP Linear fog [done]
+- EXP, EXP2, RADIAL etc still not tested! [TODO]
 
 ###\[branch renderstates\]
 - Cull face [Done, untested]
