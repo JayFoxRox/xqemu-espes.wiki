@@ -9,9 +9,9 @@
 - EXP, EXP2, RADIAL etc still not tested! [TODO]
 
 ###\[branch renderstates\]
-- Cull face [Done, untested]
-- Front-face select [Done, untested]
-- Polygon modes [Done, untested]
+- Cull face [Done]
+- Front-face select [Done]
+- Polygon modes [Done, Point mode untested]
 
 ###\[branch hacks\]
 - Some attempts to improve the PSH and get rid of GL3 bugs
