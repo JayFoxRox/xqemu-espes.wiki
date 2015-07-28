@@ -43,7 +43,6 @@
 - Point size + params + point smooth
 - Better skinning
 - Move fixed function to nv2a_vsh.c file or something
-- AntiAliasing work
 - Better dirty flag management
 - rewrite PSH code to be more like VSH code
 
