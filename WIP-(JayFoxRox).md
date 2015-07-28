@@ -50,4 +50,4 @@
 
 - Revolt menu black [NaN attributes, attributes are written to pusher using 0xb00a2 [value pushed is in esi = 0xffc00000 which comes from 0x3a7fa0 which comes from 0x64f364 which is calculated at 0xac8ad]]
 - Oddworld: Munch Od. is VERY slow
-- Chase: Hollywood Stunt Driver draws on top of Xbox logo
+- Chase: Hollywood Stunt Driver draws ~~on top of Xbox logo~~ some splash screen
