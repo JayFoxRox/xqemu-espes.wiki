@@ -1,5 +1,12 @@
 ## Currently working on:
 
+###\[branch texgen\]
+- Fix texgen reflections for EYE_LINEAR [Done but untested]
+- Fix texgen reflections for OBJECT_LINEAR [Done but untested]
+- Fix texgen reflections for SPHERE_MAP [Done but untested]
+- Fix texgen reflections for REFLECTION_MAP [Done but untested]
+- Fix texgen reflections for NORMAL_MAP [Done]
+
 ###\[branch lighting\]
 - Basic Lighting
 
