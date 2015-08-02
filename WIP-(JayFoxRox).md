@@ -1,40 +1,47 @@
 ## Currently working on:
 
-###\[branch texgen\]
+###\[branch travis-ci\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=travis-ci)
+- Travis-CI linux (gcc/clang) support [Done]
+- Travis-CI windows (mingw) support [Done]
+- Travis-CI osx support [probably later]
+- Config cleanup [TODO]
+- Deployment [TODO]
+
+###\[branch texgen\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=texgen)
 - Fix texgen reflections for EYE_LINEAR [Done but untested]
 - Fix texgen reflections for OBJECT_LINEAR [Done but untested]
 - Fix texgen reflections for SPHERE_MAP [Done but untested]
 - Fix texgen reflections for REFLECTION_MAP [Done but untested]
 - Fix texgen reflections for NORMAL_MAP [Done]
 
-###\[branch lighting\]
+###\[branch lighting\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=lighting)
 - Basic Lighting
 
-###\[branch fog\]
+###\[branch fog\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fog)
 - Fog states [done]
 - VP and FFP Linear fog [done]
 - EXP, EXP2, RADIAL etc still not tested! [TODO]
 
-###\[branch renderstates\]
+###\[branch renderstates\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=renderstates)
 - Cull face [Done]
 - Front-face select [Done]
 - Polygon modes [Done, Point mode untested]
 
-###\[branch hacks\]
+###\[branch hacks\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=hacks)
 - Some attempts to improve the PSH and get rid of GL3 bugs
 - Also where stashed changes go
 
-###\[branch window-clip\] (PAUSED!)
+###\[branch window-clip\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=window-clip)
 - Make Revolt work
 
-###\[branch clear\]
+###\[branch clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=clear)
 - Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
 - Faster clear by avoiding framebuffer upload on clear
 
-###\[branch nv2a-replay\] (PAUSED! OUTDATED!)
+###\[branch nv2a-replay\] (PAUSED! OUTDATED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=nv2a-replay)
 - GPU access recording + playback
 
-###\[branch dvdx2\] (PRIVATE!)
+###\[branch dvdx2\] (PRIVATE!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=dvdx2)
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
 
