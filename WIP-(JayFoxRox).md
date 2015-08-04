@@ -15,7 +15,14 @@
 - Fix texgen reflections for NORMAL_MAP [Done]
 
 ###\[branch lighting\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=lighting)
-- Basic Lighting
+- Populate light registers [Done]
+- Spotlights
+- Point lights
+- Directional lights
+- Materials
+- Specular
+- Local-viewer
+- Light-ranges
 
 ###\[branch fog\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fog)
 - Fog states [done]
