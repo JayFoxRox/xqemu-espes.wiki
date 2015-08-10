@@ -1,5 +1,7 @@
 # How much HLE is necessary to emulate simple Xbox apps?
 
+We'd have to emulate an XBE loader, threading emulation and at least some exported kernel functions.
+Fortunaly some of the emulated kernel functions can be re-used in the XBE loader.
 There are about 64 commonly used kernel imports. Even the most basic apps would require these.
 I'll group the 64 most basic ones by type and then explain their complexity.
 A fully fledged game seems to have about ~120 imports (Usually more crypto functions/constants and more threading).
@@ -132,3 +134,16 @@ Not neccesarry but easy.
     Kernel import                       : 0x800000C6 (@198, NtFlushBuffersFile)
 
 Not sure yet what these do and too lazy to figure it out
+
+# Where to start
+
+(First impression)
+It probably makes most sense to start with the easy functions and check if those break games.
+The emulated functions must be isolated from the rest of the kernel.
+To catch other bugs we should first hook the functions called in bad situations such as `Dbg*` or `KeBugCheck`.
+Then it should be easy to work on the libc style `Rtl*` functions. Also the crypto functions `Xc*` should be straightforward to implement [and are already part of the xqemu-tools EEPROM tool].
+File-IO could also be an easy target.
+After that we should probably work on the virtual EEPROM and the HAL IO-functions.
+We are probably in a good position then to start work on the memory functions.
+If that is also working we can start XBE Loading with `Xe*`.
+Finally, work on threading and interrupts could start.
