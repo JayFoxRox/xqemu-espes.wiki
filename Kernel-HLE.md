@@ -4,7 +4,7 @@ We'd have to emulate an XBE loader, threading emulation and at least some export
 Fortunaly some of the emulated kernel functions can be re-used in the XBE loader.
 There are about 64 commonly used kernel imports. Even the most basic apps would require these.
 I'll group the 64 most basic ones by type and then explain their complexity.
-A fully fledged game seems to have about ~120 imports (Usually more crypto functions/constants and more threading).
+A fully fledged game seems to have about ~120 imports (Usually more crypto functions/constants and more threading). The 4627 kernel contains 366 exports in total.
 
 ## Constants / Variables
 
