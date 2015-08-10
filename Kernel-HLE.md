@@ -1,7 +1,8 @@
 # How much HLE is necessary to emulate simple Xbox apps?
 
 There are about 64 commonly used kernel imports. Even the most basic apps would require these.
-I'll group them by type and then explain their complexity:
+I'll group the 64 most basic ones by type and then explain their complexity.
+A fully fledged game seems to have about ~120 imports (Usually more crypto functions/constants and more threading).
 
 ## Constants / Variables
 
