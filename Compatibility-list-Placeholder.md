@@ -19,5 +19,6 @@ This is just an experimental compatibility list.. nothing to see here
 |12345678|Much: Oddworlds Oddysee (Demo)|espes:xbox|linux-mesa-intel|broken-intro||none|
 |12345678|Dave Mirra Freestyle BMX 2 (Demo)|espes:xbox|linux-mesa-intel|broken-loading||none|
 |12345678|Sonic Heroes (E3 Demo)|espes:xbox<br><sub>Requires "shaders_dirty = true" in NV097_SET_TRANSFORM_EXECUTION_MODE + support for PS_TEXTUREMODES_DPNDNT_AR</sub>|linux-mesa-intel|broken-ingame||none|
+| | Wakeboarding Unleashed|JayFoxRox:halo-fixes|linux-mesa-intel (git)|playable<br><sub>Player invisible<sub>||http://imgur.com/a/g35hY|
 
 # Chihiro Compatibility
