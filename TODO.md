@@ -22,6 +22,10 @@ Here is what I can currently think of that is not being worked on or hasn't had 
   - Xbox 1.1 and later support
   - Xbox Alpha support
 - Xbox GPU
+  - Point rendering
+  - Two-Sided Polygonmode
+  - QUAD_STRIPs
+  - KVM memory sync
   - Use proper memory for vertex contants
   - Stateshader
   - Performance optimizations
