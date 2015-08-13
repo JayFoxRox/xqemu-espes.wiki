@@ -1,3 +1,7 @@
+Kernel HLE (High Level Emulation) can be used to avoid the need for an original xbox kernel / bios.
+This would not only make it easier to users to get started, but also allow developers to gain an insight on what's currently happening inside the virtual xbox.
+Furthermore this could be used to speed up the emulation.
+
 # How much HLE is necessary to emulate simple Xbox apps?
 
 We'd have to emulate an XBE loader, threading emulation and at least some exported kernel functions.
