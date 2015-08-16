@@ -1,11 +1,14 @@
 ## Currently working on:
 
-###\[branch travis-ci\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=travis-ci)
-- Travis-CI linux (gcc/clang) support [Done]
-- Travis-CI windows (mingw) support [Done]
-- Travis-CI osx support [probably later]
-- Config cleanup [TODO]
-- Deployment [TODO]
+###\[branch shadowbuffer\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer)
+- Support for shadow samplers [Done]
+- Rewrite the screen- to clip-space logic [Done]
+- Z-Clip Min/Max [Done, but untested]
+- Cleanup [TODO]
+
+###\[branch shadowbuffer-f24\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24)
+- Support for F24 depth format [Done, but requires a hack for precision / rounding errors]
+- Cleanup [TODO]
 
 ###\[branch texgen\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=texgen)
 - Fix texgen reflections for EYE_LINEAR [Done but untested]
@@ -44,6 +47,13 @@
 ###\[branch clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=clear)
 - Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
 - Faster clear by avoiding framebuffer upload on clear
+
+###\[branch travis-ci\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=travis-ci)
+- Travis-CI linux (gcc/clang) support [Done]
+- Travis-CI windows (mingw) support [Done]
+- Travis-CI osx support [probably later]
+- Config cleanup [TODO]
+- Deployment [TODO]
 
 ###\[branch nv2a-replay\] (PAUSED! OUTDATED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=nv2a-replay)
 - GPU access recording + playback
