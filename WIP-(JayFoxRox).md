@@ -8,6 +8,7 @@
 
 ###\[branch shadowbuffer-f24\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24)
 - Support for F24 depth format [Done, but requires a hack for precision / rounding errors]
+- Bit order might be wrong [Won't test]
 - Cleanup [TODO]
 
 ###\[branch texgen\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=texgen)
