@@ -1,5 +1,10 @@
 ## Currently working on:
 
+###\[branch polygon-offset\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=polygon-offset)
+- Support for Z factor and bias using glPolygonMode [Works, but implementation specific]
+
+
+
 ###\[branch shadowbuffer\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer)
 - Support for shadow samplers [Done]
 - Rewrite the screen- to clip-space logic [Done]
@@ -7,16 +12,14 @@
 - Cleanup [TODO]
 
 ###\[branch shadowbuffer-f24\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24)
+- shadowbuffer base
 - Support for F24 depth format [Done, but requires a hack for precision / rounding errors]
 - Bit order might be wrong [Won't test]
 - Cleanup [TODO]
 
-###\[branch texgen\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=texgen)
-- Fix texgen reflections for EYE_LINEAR [Done but untested]
-- Fix texgen reflections for OBJECT_LINEAR [Done but untested]
-- Fix texgen reflections for SPHERE_MAP [Done but untested]
-- Fix texgen reflections for REFLECTION_MAP [Done but untested]
-- Fix texgen reflections for NORMAL_MAP [Done]
+###\[branch shadowbuffer-f24-clip-control\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24-clip-control)
+- shadowbuffer-f24 base
+- Move float targets from [0,1] GL range to [0,depth_limit] xbox range
 
 ###\[branch lighting\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=lighting)
 - Populate light registers [Done]
@@ -28,25 +31,10 @@
 - Local-viewer
 - Light-ranges
 
-###\[branch fog\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fog)
-- Fog states [done]
-- VP and FFP Linear fog [done]
-- EXP, EXP2, RADIAL etc still not tested! [TODO]
-
-###\[branch renderstates\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=renderstates)
-- Cull face [Done]
-- Front-face select [Done]
-- Polygon modes [Done, Point mode untested]
-
-###\[branch hacks\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=hacks)
-- Some attempts to improve the PSH and get rid of GL3 bugs
-- Also where stashed changes go
-
 ###\[branch window-clip\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=window-clip)
-- Make Revolt work
+- Fixes the DoA3 character select
 
-###\[branch clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=clear)
-- Fix clear-regions [MASHED: DTS and possibly also Wrecked?]
+###\[branch fast-clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=clear)
 - Faster clear by avoiding framebuffer upload on clear
 
 ###\[branch travis-ci\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=travis-ci)
@@ -63,11 +51,16 @@
 - DVD-X2 auth = Needs cleanup and very hacky but works
 - DVD-Dumping = work paused
 
+###\[branch hacks\] (OUTDATED! REMOVE AFTER CHECK!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=hacks)
+- Some attempts to improve the PSH and get rid of GL3 bugs
+- Also where stashed changes go
+
 ## Queue:
 
+- Unify VP / FFP constant space
+- Avoid framebuffer flipping
 - Point size + params + point smooth
 - Better skinning
-- Move fixed function to nv2a_vsh.c file or something
 - Better dirty flag management
 - rewrite PSH code to be more like VSH code
 
