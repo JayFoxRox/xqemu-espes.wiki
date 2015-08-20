@@ -31,11 +31,13 @@
 - Local-viewer
 - Light-ranges
 
-###\[branch window-clip\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=window-clip)
+###\[branch window-clip\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=window-clip)
 - Fixes the DoA3 character select
 
-###\[branch fast-clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=clear)
+###\[branch fast-clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fast-clear)
 - Faster clear by avoiding framebuffer upload on clear
+
+## Unmaintained
 
 ###\[branch travis-ci\] (PAUSED!) ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=travis-ci)
 - Travis-CI linux (gcc/clang) support [Done]
