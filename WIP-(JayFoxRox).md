@@ -1,9 +1,12 @@
 ## Currently working on:
 
+###\[branch xid-sdl\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=xid-sdl)
+- 360 Gamepad support for testing [Works]
+- Configuration options [TODO]
+- Haptic feedback [TODO but will only be merged once we use a more recent QEMU with SDL2]
+
 ###\[branch polygon-offset\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=polygon-offset)
 - Support for Z factor and bias using glPolygonMode [Works, but implementation specific]
-
-
 
 ###\[branch shadowbuffer\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer)
 - Support for shadow samplers [Done]
