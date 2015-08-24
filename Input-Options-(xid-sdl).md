@@ -5,3 +5,9 @@ To find out the name of your device simply leave out the `,device=<name>` part a
 
 This is a temporary solution. Later versions will support mapping buttons and keys however you like.
 The button mapping might change again for the Black and White button until then.
+
+It's not possible to address different host input devices with the same name. So this will currently only work for singleplayer.
+
+## Force-Feedback
+
+There is no force feedback support yet
