@@ -71,6 +71,9 @@
 
 ## Interesting bugs:
 
+- 187 Ride or Die headlight lighting way too bright
+- DoA3 menu chars in wrong place
+- Fahrenheit splitscreen scenes are not offset properly (probably surface_x and surface_y related..)
 - VP: "MAD R#.x, c[0], c[1]" with R#.x being any normal (not nan or inf) float and c[0] = -inf, c[1] = +inf gives >= 1.0 on xbox, <= 0.0 on emu
 - Revolt menu black [NaN attributes, attributes are written to pusher using 0xb00a2 [value pushed is in esi = 0xffc00000 which comes from 0x3a7fa0 which comes from 0x64f364 which is calculated at 0xac8ad]]
 - Oddworld: Munch Od. is VERY slow
