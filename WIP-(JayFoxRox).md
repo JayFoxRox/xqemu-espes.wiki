@@ -3,7 +3,7 @@
 ###\[branch xid-sdl\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=xid-sdl)
 - 360 Gamepad support for testing [Works]
 - Configuration options [TODO]
-- Haptic feedback [TODO but will only be merged once we use a more recent QEMU with SDL2]
+- Haptic feedback [Done but entirely untested - will only be merged once we use a more recent QEMU with SDL2]
 
 ###\[branch polygon-offset\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=polygon-offset)
 - Support for Z factor and bias using glPolygonMode [Works, but implementation specific]
@@ -12,6 +12,7 @@
 - Support for shadow samplers [Done]
 - Rewrite the screen- to clip-space logic [Done]
 - Z-Clip Min/Max [Done, but untested]
+- Fix clipping bugs and perspective correction in games like DoA3 [TODO]
 - Cleanup [TODO]
 
 ###\[branch shadowbuffer-f24\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24)
