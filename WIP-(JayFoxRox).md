@@ -1,5 +1,9 @@
 ## Currently working on:
 
+###\[branch fix-conker\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fix-conker)
+- Remove assertions so conker goes to splash screen [Works]
+- Figure out why it hangs in a loop [TODO]
+
 ###\[branch xid-sdl\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=xid-sdl)
 - 360 Gamepad support for testing [Works]
 - Configuration options [TODO]
