@@ -76,6 +76,7 @@
 
 ## Interesting bugs:
 
+- College Hoops 2K7 sets bump_env_matrix for stage 0 [assertion fails!]
 - 187 Ride or Die headlight lighting way too bright
 - DoA3 menu chars in wrong place
 - Fahrenheit splitscreen scenes are not offset properly (probably surface_x and surface_y related..)
