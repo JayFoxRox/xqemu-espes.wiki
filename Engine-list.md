@@ -2,6 +2,18 @@
 
 There might also be games which were released for xbox 360 but not the original xbox. I forgot to respect that with grep - I'll remove them manually..
 
+# GoldSrc
+
+| Title |
+|-------|
+|Conuter-Strike|
+
+# Source Engine
+
+| Title |
+|---|
+|Half-Life 2|
+
 # CryEngine 1
 
 | Title | Year | Developer | Publisher | Platform |
