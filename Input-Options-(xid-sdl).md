@@ -9,4 +9,4 @@ The button mapping might change again for the Black and White button until then.
 
 ## Force-Feedback
 
-Until we use a more recent QEMU with SDL2 there won't be any force feedback support.
+Until we use a more recent QEMU with SDL2 there won't be any force feedback support. (which is already implemented but untested!)
