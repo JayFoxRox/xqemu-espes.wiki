@@ -67,6 +67,7 @@
 
 ## Queue:
 
+- Fix clear for non 32-bit framebuffers and almost all zeta buffers [test color clear using JSRF]
 - Unify VP / FFP constant space
 - Avoid framebuffer flipping
 - Point size + params + point smooth
