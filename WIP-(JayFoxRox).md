@@ -74,6 +74,7 @@
 - Better skinning
 - Better dirty flag management
 - rewrite PSH code to be more like VSH code
+- PERF: Write c[] array at once ( https://github.com/espes/xqemu/commit/967feb8c4062f5b418ad694a874673b466d2baa0#commitcomment-12992401 )
 
 ## Interesting bugs:
 
