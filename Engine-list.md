@@ -47,7 +47,6 @@ There might also be games which were released for xbox 360 but not the original 
 |Harry Potter and the Prisoner of Azkaban | 2004 | PlayStation 2, GameCube, Xbox | Electronic Arts|
 |Harry Potter and the Goblet of Fire | 2005 | Nintendo DS, PlayStation 2, PSP, GameCube, Windows, Xbox | Electronic Arts|
 |Harry Potter and the Order of the Phoenix | 2007 | Nintendo DS, PlayStation 2, PSP, Windows, Wii, Xbox | Electronic Arts|
-|Harry Potter and the Half-Blood Prince | 2009 | Nintendo DS, PlayStation 2, PlayStation 3, PSP, GameCube, Windows, Wii, Xbox 360 | Electronic Arts|
 |Headhunter Redemption | 2004 | PlayStation 2, Xbox | SEGA of America|
 |Hello Kitty: Roller Rescue | 2005 | PlayStation 2, Gamecube, Xbox, PC | XPEC Entertainment|
 |Kill Switch | 2003 | PlayStation 2, PC, Xbox | Hip Interactive, Namco Hometek|
@@ -96,14 +95,11 @@ There might also be games which were released for xbox 360 but not the original 
 |--------------|-------|-------|----------|-----------|-----------|----------------|
 |2005/05/31 - Xbox<br>2005/08/09 - PC|Advent Rising|Third person action-adventure| Microsoft Windows, Xbox|GlyphX Games|Majesco Entertainment|UE2 Build 2226|
 |2005/11/17|America's Army: Rise of a Soldier| First Person Shooter| Xbox|Secret Level|Ubisoft|UT2003 Build 928|
-|2007/08/21 - PC<br>2007/08/21 - Xbox<br>2008/10/23 - PS3<br>2009/10/07 - OS X|BioShock| First Person Shooter| Microsoft Windows, OS X,<br>Xbox 360, PlayStation 3|2K Boston/2K Australia|2K Games|UE2 Build 2226|
-|2010/02/07|BioShock 2[<sup>\[Ref\]</sup>](http://www.unrealengine.com/showcase/bioshock_2/)| First Person Shooter| Microsoft Windows, OS X, Xbox 360, PlayStation 3|2K Marin|2K Games|UE2 Build 2226|
 |2005/10/06 - PC<br>2005/10/06 - Xbox<br>2005/10/26 - PS2|Brothers In Arms: Earned in Blood| First Person Shooter| Microsoft Windows,<br>Xbox, PlayStation 2|Gearbox Software|Ubisoft|UE2 Build 2226|
 |2005/03/01 - Xbox<br>2005/03/15 - PC<br>2005/03/15 - Xbox|Brothers In Arms: Road to Hill 30| First Person Shooter| Microsoft Windows,<br>Xbox, PlayStation 2|Gearbox Software|Ubisoft|UE2 Build 2226|
 |2005/03/23 - PC<br>2005/03/23 - Xbox<br>2006/01/26 - Europe(PC)|Combat: Task Force 121<br>America's Secret Operations(City Interactive Europe version)| First-person shooter| Microsoft Windows, Xbox|Direct Action Games[<sup>\[Ref\]</sup>](http://www.xgpgaming.com/news/news.php?id=1216 XGP Gaming: Combat: Task Force 121 Announced)[<sup>\[Ref\]</sup>](http://www.extremegamer.ca/xbox/games/combat121.php)|Groove Games|UE2 Build 2110|
 |2004/03/03 - Xbox<br>2004/03/18 - PC|Dead Man's Hand| First Person Shooter| Microsoft Windows, Xbox|Human Head Studios|Atari|UE2 Build 2110|
 |2003/12/02|Deus Ex: Invisible War| Action role-playing game| Microsoft Windows, Xbox|Ion Storm Inc.|Eidos Interactive|Warfare Build 777|
-|2012/03/07 - Xbox 360<br>2012/04/03 - PS3<br>2012/09/06 - PC|I Am Alive[<sup>\[Ref\]</sup>](http://www.linkedin.com/pub/dir/gregori/clauzel)| Third Person Shooter| Xbox 360, PlayStation 3, Microsoft Windows|Ubisoft Shanghai|Ubisoft||
 |2005/10/20 - PC<br>2005/10/26 - Xbox|Land of the Dead: Road to Fiddler's Green| First Person Shooter| Microsoft Windows, Xbox|Brainbox Games|Groove Games|UE2 BUild 2226|
 |2003/11/18|Magic: The Gathering - Battlegrounds| Fighting| Microsoft Windows, Xbox|Secret Level|Atari|Warfare Build 926|
 |2004/10/19 - Xbox<br>2004/10/26 - PC|Men of Valor: Vietnam| First Person Shooter| Microsoft Windows, Xbox|2015, Inc.|Vivendi Universal Games|Warfare Build 926|
