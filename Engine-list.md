@@ -122,3 +122,7 @@ There might also be games which were released for xbox 360 but not the original 
 |2006/01/24 - Xbox<br>2006/04/03 - PC<br>2007/03/27 - Europe(PC)|World War II Combat: Road to Berlin<br>Battlestrike: Secret Weapons(City Interactive Europe version)| First Person Shooter| Microsoft Windows, Xbox| Direct Action Games|Groove Games|UE2 Build 2110|
 |2006/06/21 - Xbox<br>2006/06/25 - PC<br>2007/06/25 - Europe(PC)|World War II Combat: Iwo Jima<br>The Heat of War(City Interactive Europe version)| First Person Shooter| Microsoft Windows, Xbox|Direct Action Games[<sup>\[Ref\]</sup>](http://web.archive.org/web/20110718173237/http://bonusweb.idnes.cz/download/screenshoty/ww2combat_ijscr.html)|Groove Games|UE2 Build 2110|
 |2003/11/18 - PC<br>2003/11/18 - PS2<br>2003/11/24 - Xbox|XIII| First Person Shooter| Microsoft Windows,<br>Xbox, PlayStation 2,<br>Gamecube, OS X| Ubisoft Paris| Ubisoft|Warfare Build 829|
+
+
+*Contains information from https://en.wikipedia.org/wiki/List_of_CryEngine_games, https://en.wikipedia.org/wiki/List_of_Unreal_Engine_games and https://en.wikipedia.org/wiki/List_of_RenderWare_games
+<br>License: https://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License*
