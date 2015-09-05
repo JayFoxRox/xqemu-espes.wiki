@@ -3,8 +3,8 @@ I was using Xbox Dashboard 5960 (Copied from Xbox via FTP) and XboxHDM 1.9 (Down
 My copy of XQEMU is a development version from September 5, 2015 based on espes repo.
 
 
-* Prepare xboxhdm 1.9 by moving dashboard files to `<xboxhdm root dir>/linux/C` [following is to verify your structure; from terminal in `<xboxhdm root dir>`]
-  ```
+* Prepare xboxhdm 1.9 by moving dashboard files to `<xboxhdm root dir>/linux/C` [following is to verify your structure; from terminal in `<xboxhdm root dir>`]<br>
+ ```
 $ tree
 .
 ├── cygwin1.dll
@@ -119,8 +119,8 @@ $ tree
 └── Tutorial.txt
 ```
 
-* Create the `linux.iso` [from terminal in `<xboxhdm root dir>`]
-  ```
+* Create the `linux.iso` [from terminal in `<xboxhdm root dir>`]<br>
+ ```
 $ ./make-iso-lin.sh 
 I: -input-charset not specified, using utf-8 (detected in locale settings)
 Size of boot image is 4 sectors -> No emulation
@@ -149,13 +149,13 @@ Path table size(bytes): 436
 Max brk space used 5a000
 94927 extents written (185 MB)
 ```
-* You should have a ~200MB `linux.iso` file now [following is to verify your structure; from terminal in `<xboxhdm root dir>`]
-  ```
+* You should have a ~200MB `linux.iso` file now [following is to verify your structure; from terminal in `<xboxhdm root dir>`]<br>
+ ```
 $ ls -l -h linux.iso 
 ... 186M Sep  5 23:31 linux.iso
 ```
-* `configure` and `make` i386(!) QEMU [from terminal in `<xqemu root dir>`]
-  ```
+* `configure` and `make` i386(!) QEMU [from terminal in `<xqemu root dir>`]<br>
+ ```
 $ ./configure --cc=clang --python=python2 --disable-kvm --disable-xen --disable-vnc --disable-user --target-list=i386-softmmu
 Install prefix    /usr/local
 BIOS directory    /usr/local/share/qemu
@@ -205,14 +205,14 @@ $ make
   LINK  i386-softmmu/qemu-system-i386
 ```
 
-* Create (compressed) base image for the 8GB Xbox HDD [from terminal in <xqemu root dir>]
-  ```
+* Create (compressed) base image for the 8GB Xbox HDD [from terminal in <xqemu root dir>]<br>
+ ```
 $ qemu-img create -f qcow2 xbox_harddisk.qcow2 8G 
 Formatting 'xbox-5960.qcow2', fmt=qcow2 size=8589934592 encryption=off cluster_size=65536 lazy_refcounts=off 
 ```
 
-* Boot a virtual machine with XboxHDM [from terminal in <xqemu root dir>]
-  ```
+* Boot a virtual machine with XboxHDM [from terminal in <xqemu root dir>]<br>
+ ```
 $ ./i386-softmmu/qemu-system-i386 -hda xbox-5960.qcow2 -cdrom ~/Data/Downloads/xboxhdm/xboxhdm/linux.iso 
 ```
   * XboxHDM will start up. Type `2` and hit enter<br>![2](http://i.imgur.com/1AxvadJl.png)
@@ -226,8 +226,8 @@ $ ./i386-softmmu/qemu-system-i386 -hda xbox-5960.qcow2 -cdrom ~/Data/Downloads/x
   * Your HDD is ready now. You can close the window or use option `8` before to quit nicely (won't have any impact on your HDD image but it will say `Goodbye!` which is totally worth the effort).<br>![quit](http://i.imgur.com/I3eBitbl.png)
 
 
-* Your image should be ~200MB now
-  ```
+* Your image should be ~200MB now<br>
+ ```
 $ ls -l -h xbox-5960.qcow2 
 ... 176M Sep  6 00:13 xbox-5960.qcow2
 ```
