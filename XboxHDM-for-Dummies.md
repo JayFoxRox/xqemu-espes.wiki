@@ -232,4 +232,4 @@ $ ls -l -h xbox-5960.qcow2
 ... 176M Sep  6 00:13 xbox-5960.qcow2
 ```
 
-* Now follow [Getting Started](https://github.com/espes/xqemu/wiki/Getting-Started) (You'd probably want to `configure && make` XQEMU next).
+* Now follow [Getting Started](https://github.com/espes/xqemu/wiki/Getting-Started) (You'd probably want to `configure ... && make` XQEMU next).
