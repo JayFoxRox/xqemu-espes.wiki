@@ -1,3 +1,7 @@
+Lists are obviously incomplete and mainly notes for developers.
+
+# Generic
+
 (Credits to pcmaker for finding those failing assertions!)
 
 ```
@@ -6,10 +10,6 @@ Antz Extreme Racing
 F24 framebuffer..
 hw/xbox/nv2a_vsh.c:367	JayFoxRox	xqemu	lighting	002092c0b3ef0d022df7437f0e8083c1c6c03c15
 
-
-Breakdown
-Missing DSP instruction, not sure which one
-hw/xbox/dsp/dsp_emu.inl:40	JayFoxRox	xqemu	lighting	002092c0b3ef0d022df7437f0e8083c1c6c03c15
 
 
 College Hoops 2K7
@@ -58,3 +58,36 @@ simply untested
 hw/xbox/nv2a.c:5454	JayFoxRox	xqemu	lighting	002092c0b3ef0d022df7437f0e8083c1c6c03c15
 
 ```
+
+
+
+
+# Bad shaders
+
+```
+Buffy the Vampire Slayer: Chaos Bleeds = Unknown bug
+
+007: Nightfire	                      Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	62bf26537c631b978bfac6e127db9d7c54153d96	                 nv2a: fragment shader compilation failed: 0(46) : error C7011: implicit cast from "float" to "vec3"
+Airforce Delta Storm / Deadly Skies	  Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	62bf26537c631b978bfac6e127db9d7c54153d96	          Menu / nv2a: fragment shader compilation failed: 0(48) : error C7011: implicit cast from "float" to "vec3"
+Corvette	                            Intro	Shader	JayFoxRox	    xqemu	dsp-and_xx	76c0cf8d8738cc3bbc81af462d41d00899c37922	Loading screen / nv2a: fragment shader compilation failed: 0(48) : error C7011: implicit cast from "float" to "vec3"
+International Superstar Soccer 2[EU]	Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	48f36b8f44136ad7026a1da999f604e5b2059151	                 nv2a: fragment shader compilation failed: 0(57) : error C7011: implicit cast from "float" to "vec3"
+NASCAR 07	                            Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	bd09a5327fbb10d324bf3b84f0caa26aaed3057d	          Menu / nv2a: fragment shader compilation failed: 0(62) : error C7011: implicit cast from "float" to "vec3"
+```
+
+Should have been fixed:
+
+```
+Call of Duty 2: Big Red One	    Intro	  Shader	JohnGodgames	xqemu	xid-sdl-win	48f36b8f44136ad7026a1da999f604e5b2059151	          Menu / nv2a: fragment shader compilation failed: 0(48) : error C7623: implicit narrowing of type from "vec3" to "float"
+King Arthur	                    Intro 	Shader	JohnGodgames	xqemu	xid-sdl-win	48f36b8f44136ad7026a1da999f604e5b2059151	          Menu / nv2a: fragment shader compilation failed: 0(63) : error C7623: implicit narrowing of type from "vec3" to "float"
+Mace Griffin: Bounty Hunter	    Nothing	Shader	JayFoxRox	    xqemu	lighting	  002092c0b3ef0d022df7437f0e8083c1c6c03c15	                "nv2a: fragment shader compilation failed: 0(56) : error C7623: implicit narrowing of type from "vec3" to "float"
+Psychonauts	                    Intro	  Shader	JohnGodgames	xqemu	xid-sdl-win	7527139064297278a3277b4131d7d85ad964a5fa	Loading screen / nv2a: fragment shader compilation failed: 0(46) : error C7623: implicit narrowing of type from "vec3" to "float"
+```
+
+```
+Dinotopia: The Sunstone Odyssey	Intro	Shader	JayFoxRox	    xqemu	dsp-and_xx	76c0cf8d8738cc3bbc81af462d41d00899c37922	          Menu / nv2a: vertex shader compilation failed: 0(115) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
+Pilot Down: Behind Enemy Lines	Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	7527139064297278a3277b4131d7d85ad964a5fa	          Menu / nv2a: vertex shader compilation failed: 0(120) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
+Prisoner of War	                Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	48f36b8f44136ad7026a1da999f604e5b2059151	Opening videos / nv2a: vertex shader compilation failed: 0(115) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
+Red Faction II	                Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	7527139064297278a3277b4131d7d85ad964a5fa	          Menu / nv2a: vertex shader compilation failed: 0(118) : error C0000: syntax error, unexpected reserved word "float", expecting ','
+```
+
+
