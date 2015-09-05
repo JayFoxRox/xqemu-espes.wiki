@@ -1,3 +1,5 @@
+# Test different primitive types
+
 First force a QUAD_STRIP in the beginning of BEGIN_END:
 ```
 if (parameter == NV097_SET_BEGIN_END_OP_TRIANGLE_STRIP) {
