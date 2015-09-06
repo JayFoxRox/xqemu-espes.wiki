@@ -213,7 +213,7 @@ Formatting 'xbox-5960.qcow2', fmt=qcow2 size=8589934592 encryption=off cluster_s
 
 * Boot a virtual machine with XboxHDM [from terminal in <xqemu root dir>]<br>
  ```
-$ ./i386-softmmu/qemu-system-i386 -hda xbox-5960.qcow2 -cdrom ~/Data/Downloads/xboxhdm/xboxhdm/linux.iso 
+$ ./i386-softmmu/qemu-system-i386 -hda xbox-5960.qcow2 -cdrom <xboxhdm root dir>/linux.iso 
 ```
   * XboxHDM will start up. Type `2` and hit enter<br>![2](http://i.imgur.com/1AxvadJl.png)
   * Now type `xboxhd` and hit enter<br>![xboxhd](http://i.imgur.com/5QS1pB3l.png)
