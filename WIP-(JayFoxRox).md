@@ -74,7 +74,6 @@
 
 ## Interesting bugs:
 
-- Silent Hill 2 trees+foliage bad [broken alpha] & texture cache / binding issues?
 - College Hoops 2K7 sets bump_env_matrix for stage 0 [assertion fails!]
 - 187 Ride or Die headlight lighting way too bright
 - DoA3 menu chars in wrong place
