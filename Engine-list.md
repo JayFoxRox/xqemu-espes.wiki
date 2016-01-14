@@ -124,6 +124,6 @@ There might also be games which were released for Xbox 360 but not the original 
 |2003/11/18 - PC<br>2003/11/18 - PS2<br>2003/11/24 - Xbox|XIII| First Person Shooter| Microsoft Windows,<br>Xbox, PlayStation 2,<br>GameCube, OS X| Ubisoft Paris| Ubisoft|Warfare Build 829|
 
 
-*Contains information from (here)[https://en.wikipedia.org/wiki/List_of_CryEngine_games], (here)[https://en.wikipedia.org/wiki/List_of_Unreal_Engine_games] and (here)[https://en.wikipedia.org/wiki/List_of_RenderWare_games].
+*Contains information from [here](https://en.wikipedia.org/wiki/List_of_CryEngine_games), [here](https://en.wikipedia.org/wiki/List_of_Unreal_Engine_games) and [here](https://en.wikipedia.org/wiki/List_of_RenderWare_games).
 
 License: https://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License*
