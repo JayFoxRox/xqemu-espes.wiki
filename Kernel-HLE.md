@@ -49,7 +49,7 @@ Easy to emulate
 
 Hard to emulate
 
-## Graphics and audio handling
+## AV handling
 
     Kernel import                       : 0x80000004 (@4, AvSetSavedDataAddress)
     Kernel import                       : 0x80000001 (@1, AvGetSavedDataAddress)
