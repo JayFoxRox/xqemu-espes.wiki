@@ -1,13 +1,14 @@
-Kernel HLE (High Level Emulation) can be used to avoid the need for an original xbox kernel / bios.
-This would not only make it easier to users to get started, but also allow developers to gain an insight on what's currently happening inside the virtual xbox.
-Furthermore this could be used to speed up the emulation.
+Kernel HLE (High Level Emulation) can be used to avoid the need for an original Xbox kernel or BIOS.
+This would not only make it easier to users to get started, but also allow developers to gain an insight on what's currently happening inside the virtual Xbox.
+
+Furthermore, this could be used to speed up the emulation.
 
 # How much HLE is necessary to emulate simple Xbox apps?
 
-We'd have to emulate an XBE loader, threading emulation and at least some exported kernel functions.
-Fortunaly some of the emulated kernel functions can be re-used in the XBE loader.
-There are about 64 commonly used kernel imports. Even the most basic apps would require these.
-I'll group the 64 most basic ones by type and then explain their complexity.
+We'd have to emulate an XBE loader, threading emulation, and at least some exported kernel functions.
+Fortunately, some of the emulated kernel functions can be re-used in the XBE loader.
+There are about 64 commonly used kernel imports. Even the most basic software would require these.
+I'll group the 64 most basic ones by type, and then explain their complexity.
 A fully fledged game seems to have about ~120 imports (Usually more crypto functions/constants and more threading). The 4627 kernel contains 366 exports in total.
 
 ## Constants / Variables
@@ -17,7 +18,7 @@ A fully fledged game seems to have about ~120 imports (Usually more crypto funct
 
 Very easy to emulate
 
-## File-IO and Harddisk
+## File I/O and hard disk drive
 
     Kernel import                       : 0x80000028 (@40, HalDiskCachePartitionCount)
     Kernel import                       : 0x800000BB (@187, NtClose)
@@ -48,7 +49,7 @@ Easy to emulate
 
 Hard to emulate
 
-## AV-Handling
+## Graphics and audio handling
 
     Kernel import                       : 0x80000004 (@4, AvSetSavedDataAddress)
     Kernel import                       : 0x80000001 (@1, AvGetSavedDataAddress)
@@ -65,7 +66,7 @@ Easy to emulate
 
 Easy to emulate
 
-## Date/Time and Timers
+## Date/time and timers
 
     Kernel import                       : 0x80000080 (@128, KeQuerySystemTime)
     Kernel import                       : 0x80000095 (@149, KeSetTimer)
@@ -78,7 +79,7 @@ Hard to emulate, except for `KeQuerySystemTime`
     Kernel import                       : 0x80000147 (@327, XeLoadSection)
     Kernel import                       : 0x80000148 (@328, XeUnloadSection)
 
-Easy to emulate but lots of work and many places for bugs
+Easy to emulate, but lots of work and many places for [[Game specific bugs]]
 
 ## HAL
 
@@ -105,7 +106,7 @@ Easy to emulate
     Kernel import                       : 0x80000077 (@119, KeInsertQueueDpc)
     Kernel import                       : 0x80000091 (@145, KeSetEvent)
 
-Very hard to emulate, probably the dealbreaker
+Very hard to emulate, probably the deal breaker
 
 ## Interrupt control
 
@@ -114,7 +115,7 @@ Very hard to emulate, probably the dealbreaker
     Kernel import                       : 0x8000002C (@44, HalGetInterruptVector)
     Kernel import                       : 0x80000064 (@100, KeDisconnectInterrupt)
 
-Could be hard to emulate but could also turn out to be easy
+Could be hard to emulate, but could also turn out to be easy
 
 ## Exception Handling
 
@@ -122,14 +123,14 @@ Could be hard to emulate but could also turn out to be easy
     Kernel import                       : 0x80000138 (@312, RtlUnwind)
     Kernel import                       : 0x8000012E (@302, RtlRaiseException)
 
-Hard to emulate but probably not necessary
+Hard to emulate, but probably not necessary
 
 ## Unused / Debug / Crash-Handling
 
     Kernel import                       : 0x80000008 (@8, DbgPrint)
     Kernel import                       : 0x8000005F (@95, KeBugCheck)
 
-Not neccesarry but easy.
+Not necessary, but easy.
 
 ## Unknown
 
@@ -142,12 +143,12 @@ Not sure yet what these do and too lazy to figure it out
 # Where to start
 
 (First impression)
-It probably makes most sense to start with the easy functions and check if those break games.
+It probably makes the most sense to start with the easy functions and check if those break games.
 The emulated functions must be isolated from the rest of the kernel.
-To catch other bugs we should first hook the functions called in bad situations such as `Dbg*` or `KeBugCheck`.
+To catch other bugs, we should first hook the functions called in bad situations such as `Dbg*` or `KeBugCheck`.
 Then it should be easy to work on the libc style `Rtl*` functions. Also the crypto functions `Xc*` should be straightforward to implement [and are already part of the xqemu-tools EEPROM tool].
-File-IO could also be an easy target.
-After that we should probably work on the virtual EEPROM and the HAL IO-functions.
+File I/O could also be an easy target.
+After that, we should probably work on the virtual EEPROM and the HAL IO-functions.
 We are probably in a good position then to start work on the memory functions.
 If that is also working we can start XBE Loading with `Xe*`.
 Finally, work on threading and interrupts could start.
