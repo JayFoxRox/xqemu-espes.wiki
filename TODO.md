@@ -3,19 +3,19 @@ https://github.com/espes/xqemu/wiki/TODO
 Here is what I can currently think of that is not being worked on or hasn't had any [known] progress lately:
 
 - Infrastructure
-  - Compatibility List
+  - Compatibility list
   - PR
   - Automated testing
   - Automated deployment
 - OpenXDK
   - Pushbuffer support so we can test more easily
-- Gamepad emulation
+- Input emulation
   - Analog controls missing
-  - No easy way to connect 360 gamepad
-  - Emulation of dancepads etc.
+  - No easy way to connect controllers
+  - Emulation of dance pads etc.
 - Windows port
 - Virtual FATX device [ask @JayFoxRox first! Completed for QEMU 2.0 in late 2014]
-- DVD Authentication [Ask @JayFoxRox first! Work done in early 2015]
+- DVD authentication [Ask @JayFoxRox first! Work done in early 2015]
 - Bootrom HLE [Ask @JayFoxRox first! Work done in mid 2014]
 - Kernel HLE [Ask @JayFoxRox first! Work done in mid 2015]
 - Hardware variations:
@@ -23,21 +23,21 @@ Here is what I can currently think of that is not being worked on or hasn't had 
   - Xbox Alpha support
 - Xbox GPU
   - Point rendering
-  - Two-Sided Polygonmode
+  - Two-sided Polygon mode
   - QUAD_STRIPs
   - KVM memory sync
-  - Use proper memory for vertex contants
-  - Stateshader
+  - Use proper memory for vertex constants
+  - State shader
   - Performance optimizations
-  - PIO Mode for xbox linux
+  - PIO Mode for Xbox Linux
   - Skinning modes
-  - Patch-Surfaces
+  - Patch surfaces
   - Fix register addressing
-  - Verify vertex-program instructions
+  - Verify vertex program instructions
   - Verify combiners
-  - Test and emulate behaviour in case of invalid states
-- Xbox Audio
-- Xbox Networking [Ask @grovespaz (lufix on irc) first! He started work on it mid 2015]
+  - Test and emulate behavior in case of invalid states
+- Xbox audio (MCPX)
+- Xbox networking [Ask @grovespaz (lufix on irc) first! He started work on it mid 2015]
 - Code cleanup
   - Rename functions and reorganize NV2A file structure
-- Savestates
+- Save states
