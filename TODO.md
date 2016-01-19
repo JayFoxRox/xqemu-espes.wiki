@@ -3,17 +3,17 @@ https://github.com/espes/xqemu/wiki/TODO
 Here is what I can currently think of that is not being worked on or hasn't had any [known] progress lately:
 
 - Infrastructure
-  - Compatibility list
+  - Compatibility list [Done? (internal version - ask pcmaker for access)]
   - PR
   - Automated testing
   - Automated deployment
 - OpenXDK
-  - Pushbuffer support so we can test more easily
+  - ~~Pushbuffer support so we can test more easily~~ Done by espes!
 - Input emulation
   - Analog controls missing
   - No easy way to connect controllers
   - Emulation of dance pads etc.
-- Windows port
+- ~~Windows port~~ Done but problems?
 - Virtual FATX device [ask @JayFoxRox first! Completed for QEMU 2.0 in late 2014]
 - DVD authentication [Ask @JayFoxRox first! Work done in early 2015]
 - Bootrom HLE [Ask @JayFoxRox first! Work done in mid 2014]
@@ -37,7 +37,7 @@ Here is what I can currently think of that is not being worked on or hasn't had 
   - Verify combiners
   - Test and emulate behavior in case of invalid states
 - Xbox audio (MCPX)
-- Xbox networking [Ask @grovespaz (lufix on irc) first! He started work on it mid 2015]
+- ~~Xbox networking [Ask @grovespaz (lufix on irc) first! He started work on it mid 2015]~~ Done by @mborgerson!
 - Code cleanup
   - Rename functions and reorganize NV2A file structure
 - Save states
