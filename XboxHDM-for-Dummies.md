@@ -1,9 +1,6 @@
-This page is what I did to turn a dump of the Xbox Dashboard into a bootable Xbox harddrive image using xboxhdm.
-I was using Xbox Dashboard 5960 (Copied from Xbox via FTP) and XboxHDM 1.9 (Downloaded from the Internet).
-My copy of XQEMU is a development version from September 5, 2015 based on espes repo.
+This is what I did to turn a dump of the Xbox Dashboard into a bootable Xbox hard disk drive image using XboxHDM. I was using Xbox Dashboard 5960 (copied from Xbox via FTP) and XboxHDM 1.9. My copy of XQEMU is a development version from September 5, 2015 based on espes' repo.
 
-
-* Prepare xboxhdm 1.9 by moving dashboard files to `<xboxhdm root dir>/linux/C` [following is to verify your structure; from terminal in `<xboxhdm root dir>`]<br>
+* Prepare XboxHDM by moving dashboard files to `<xboxhdm root dir>/linux/C` [following is to verify your structure; from terminal in `<xboxhdm root dir>`]<br>
  ```
 $ tree
 .
@@ -205,7 +202,7 @@ $ make
   LINK  i386-softmmu/qemu-system-i386
 ```
 
-* Create (compressed) base image for the 8GB Xbox HDD [from terminal in <xqemu root dir>]<br>
+* Create (compressed) base image for the 8GB Xbox HDD (NOT 10GB) [from terminal in <xqemu root dir>]<br>
  ```
 $ qemu-img create -f qcow2 xbox_harddisk.qcow2 8G 
 Formatting 'xbox-5960.qcow2', fmt=qcow2 size=8589934592 encryption=off cluster_size=65536 lazy_refcounts=off 
