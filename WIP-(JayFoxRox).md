@@ -1,34 +1,9 @@
 ## Currently working on:
 
-###\[branch fix-conker\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fix-conker)
-- Remove assertions so conker goes to splash screen [Works]
-- Figure out why it hangs in a loop [TODO]
+[Please check my open pull requests on this repo!](https://github.com/JayFoxRox/xqemu/pulls)
 
-###\[3d-stc\]
+###\[3d-stc\] (Private?)
 - 3D STC textures [still broken, but colors are correct?!] (used in Kingdom Under Fire [- The Crusaders] loadscreens for the "Loading" text).
-
-###\[branch shadowbuffer\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer)
-- Support for shadow samplers [Done]
-- Rewrite the screen- to clip-space logic [Done]
-- Z-Clip Min/Max [Done, but untested]
-- Fix clipping bugs and perspective correction in games like DoA3 [TODO]
-- Cleanup [TODO]
-
-###\[branch shadowbuffer-f24\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24)
-- shadowbuffer base
-- Support for F24 depth format [Done, but requires a hack for precision / rounding errors]
-- Bit order might be wrong [Won't test]
-- Cleanup [TODO]
-
-###\[branch shadowbuffer-f24-clip-control\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=shadowbuffer-f24-clip-control)
-- shadowbuffer-f24 base
-- Move float targets from [0,1] GL range to [0,depth_limit] xbox range
-
-###\[branch window-clip\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=window-clip)
-- Fixes the DoA3 character select
-
-###\[branch fast-clear\] ![](https://travis-ci.org/JayFoxRox/xqemu.svg?branch=fast-clear)
-- Faster clear by avoiding framebuffer upload on clear
 
 ## Unmaintained
 
