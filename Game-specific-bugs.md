@@ -94,7 +94,6 @@ Psychonauts	                    Intro	  Shader	JohnGodgames	xqemu	xid-sdl-win	75
 ## Missing newline or something?
 
 ```
-Dinotopia: The Sunstone Odyssey	Intro	Shader	JayFoxRox	    xqemu	dsp-and_xx	76c0cf8d8738cc3bbc81af462d41d00899c37922	          Menu / nv2a: vertex shader compilation failed: 0(115) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
 Pilot Down: Behind Enemy Lines	Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	7527139064297278a3277b4131d7d85ad964a5fa	          Menu / nv2a: vertex shader compilation failed: 0(120) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
 Prisoner of War	                Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	48f36b8f44136ad7026a1da999f604e5b2059151	Opening videos / nv2a: vertex shader compilation failed: 0(115) : error C0000: syntax error, unexpected reserved word "float", expecting ',' or ';' at token "float"
 Red Faction II	                Intro	Shader	JohnGodgames	xqemu	xid-sdl-win	7527139064297278a3277b4131d7d85ad964a5fa	          Menu / nv2a: vertex shader compilation failed: 0(118) : error C0000: syntax error, unexpected reserved word "float", expecting ','
