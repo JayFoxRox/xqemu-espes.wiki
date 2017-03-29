@@ -4,7 +4,7 @@ There might also be games which were released for Xbox 360 but not the original 
 
 | Title |
 |-------|
-|Counter-Strike|
+|Conuter-Strike|
 
 # Source Engine
 
@@ -23,12 +23,12 @@ There might also be games which were released for Xbox 360 but not the original 
 
 | Title | Year | Platform | Publisher/Developer |
 |-------|------|----------|---------------------|
-|AFL Live 2003 | 2002 | PlayStation 2, Xbox, PC | IR Gurus |
-|AFL Live 2004 | 2003 | PlayStation 2, Xbox, PC | IR Gurus |
-|AFL Live Premiership Edition | 2004 | PlayStation 2, Xbox, PC | IR Gurus |
+|AFL Live 2003 | 2002 | PlayStation 2, Xbox | IR Gurus |
+|AFL Live 2004 | 2003 | PlayStation 2, Xbox | IR Gurus |
+|AFL Live Premiership Edition | 2004 | PlayStation 2, Xbox | IR Gurus |
 |Battlefield 2: Modern Combat | 2005 | PlayStation 2, Xbox, Xbox 360 | Digital Illusions CE|DICE|
-|Black | 2006 | PlayStation 2, Xbox | Criterion Games/Electronic Arts|
-|Blitz: The League | 2005 | PlayStation 2, Xbox, Xbox 360, PSP | Midway Games|
+|Black | 2006 | PlayStation 2, Xbox, | Criterion Games/Electronic Arts|
+|Blitz: The League | 2005 | PlayStation 2, Xbox | Midway Games|
 |Broken Sword: The Sleeping Dragon | 2003 | PlayStation 2, PC, Xbox | The Adventure Company, THQ|
 |Burnout | 2001 | GameCube, PlayStation 2, Xbox | Criterion Games/Acclaim Entertainment|
 |Burnout 2: Point of Impact | 2002 | GameCube, PlayStation 2, Xbox | Criterion Games/Acclaim Entertainment|
@@ -38,50 +38,50 @@ There might also be games which were released for Xbox 360 but not the original 
 |Cold Fear | 2005 | PlayStation 2, Xbox, PC | Darkworks, Ubisoft|
 |Commandos: Strike Force | 2006 | PlayStation 2, PC, Xbox | Eidos Interactive|
 |Darkwatch | 2005 | PlayStation 2, Xbox | Capcom|
-|Dead to Rights II | 2005 | PlayStation 2, Xbox, PC | WideScreen Games, Namco Hometek|
-|Evil Dead: Regeneration | 2005 | PlayStation 2, Xbox, PC | Cranky Pants Games, THQ|
-|Gauntlet: Seven Sorrows | 2005 | PlayStation 2, Xbox, Xbox 360 | Midway Home Entertainment Inc.|
-|Grand Theft Auto III | 2001 | PlayStation 2, PlayStation 3, PlayStation 4, PC, Xbox, Mac OS X, IOS, Android, Fire OS | Rockstar Games, Take-Two Interactive|
-|Grand Theft Auto: Vice City | 2002 | PlayStation 2, PlayStation 3, PlayStation 4, PC, Xbox, Mac OS X, IOS, Android, Fire OS | Rockstar Games, Take-Two Interactive|
-|Grand Theft Auto: San Andreas | 2004 | PlayStation 2, PlayStation 3, PlayStation 4, PC, Xbox, Xbox 360, Mac OS X, IOS, Android, Windows Phone, Fire OS | Rockstar Games, Take-Two Interactive|
-|Harry Potter and the Prisoner of Azkaban | 2004 | PlayStation 2, GameCube, Xbox, PC, GBA | Electronic Arts|
-|Harry Potter and the Goblet of Fire | 2005 | Nintendo DS, PlayStation 2, PSP, GameCube, PC, Xbox, GBA | Electronic Arts|
-|Harry Potter and the Order of the Phoenix | 2007 | Nintendo DS, PlayStation 2, PSP, PC, Wii, Xbox, PlayStation 3, Mac OS X | Electronic Arts|
+|Dead to Rights II | 2005 | PlayStation 2, Xbox | WideScreen Games, Namco Hometek|
+|Evil Dead: Regeneration | 2005 | PlayStation 2, Xbox, Windows | Cranky Pants Games, THQ|
+|Gauntlet: Seven Sorrows | 2005 | PlayStation 2, Xbox | Midway Home Entertainment Inc.|
+|Grand Theft Auto III | 2001 | PlayStation 2, PlayStation 3, PC, Xbox, Mac OS X, IOS, Android | Rockstar Games, Take-Two Interactive|
+|Grand Theft Auto: Vice City | 2002 | PlayStation 2, PlayStation 3, PC, Xbox, Mac OS X, IOS, Android | Rockstar Games, Take-Two Interactive|
+|Grand Theft Auto: San Andreas | 2004 | PlayStation 2, PlayStation 3, PC, Xbox, Xbox 360, Mac OS X, IOS, Android, Windows Phone, Amazon Kindle | Rockstar Games, Take-Two Interactive|
+|Harry Potter and the Prisoner of Azkaban | 2004 | PlayStation 2, GameCube, Xbox | Electronic Arts|
+|Harry Potter and the Goblet of Fire | 2005 | Nintendo DS, PlayStation 2, PSP, GameCube, Windows, Xbox | Electronic Arts|
+|Harry Potter and the Order of the Phoenix | 2007 | Nintendo DS, PlayStation 2, PSP, Windows, Wii, Xbox | Electronic Arts|
 |Headhunter Redemption | 2004 | PlayStation 2, Xbox | SEGA of America|
-|Hello Kitty: Roller Rescue | 2005 | PlayStation 2, GameCube, Xbox, PC | XPEC Entertainment|
-|Kill Switch | 2003 | PlayStation 2, PC, Xbox, GBA | Hip Interactive, Namco Hometek|
-|Madagascar | 2005 | GameCube, PlayStation 2, PC, Xbox, Nintendo DS, GBA | Activision Publishing|
-|Manhunt | 2003 | PC, PlayStation 2, Xbox, PlayStation 3 | Rockstar North|
-|Max Payne 2: The Fall of Max Payne | 2003 | PlayStation 2, Xbox, PC | Rockstar Vienna|
+|Hello Kitty: Roller Rescue | 2005 | PlayStation 2, Gamecube, Xbox, PC | XPEC Entertainment|
+|Kill Switch | 2003 | PlayStation 2, PC, Xbox | Hip Interactive, Namco Hometek|
+|Madagascar | 2005 | GameCube, PlayStation 2, PC, Xbox | Activision Publishing|
+|Manhunt | 2003 | PC, PlayStation 2, Xbox | Rockstar North|
+|Max Payne 2: The Fall of Max Payne | 2003 | PlayStation 2, Xbox | Rockstar Vienna|
 |MLB 2K5 | 2004 | PlayStation 2, Xbox | 2K Sports|
 |Mortal Kombat: Armageddon | 2006 | PlayStation 2, Xbox, Wii | Midway Home Entertainment Inc.|
 |Mortal Kombat: Deadly Alliance | 2002 | Game Boy Advance, GameCube, PlayStation 2, Xbox | Midway|
-|Mortal Kombat: Deception | 2004 | GameCube, PlayStation 2, Xbox, PSP | Midway Home Entertainment|
-|NBA Ballers | 2004 | PlayStation 2, Xbox, GameCube, PSP | Midway, Midway Games|
-|NFL Blitz 20-03 | 2002 | PlayStation 2, GameCube, Xbox | Midway|
+|Mortal Kombat: Deception | 2004 | GameCube, PlayStation 2, Xbox | Midway Home Entertainment|
+|NBA Ballers | 2004 | PlayStation 2, Xbox | Midway, Midway Games|
+|NFL Blitz 20-03 | 2002 | PlayStation 2, Gamecube, Microsoft Xbox | Midway|
 |NRL Rugby League | 2003 | PlayStation 2, PC, Xbox | Tru Blu Entertainment|
-|ObsCure | 2004 | PlayStation 2, PC, Xbox | DreamCatcher Interactive, MC2 France, MC2-Microïds|
+|ObsCure | 2004 | PlayStation 2, Windows, Xbox | DreamCatcher Interactive, MC2 France, MC2-Microïds|
 |Outlaw Golf 2 | 2004 | PlayStation 2, Xbox | Global Star Software|
-|Puyo Pop Fever | 2004 | PlayStation 2, GameCube, Xbox, Dreamcast, Mac OS X, GBA, PC, PSP, DS, Xbox 360, PDA, Pocket PC | SEGA|
-|RoboCop | 2003 | PC, PlayStation 2, Xbox, GameCube | Titus Software|Titus |
+|Puyo Pop Fever | 2004 | PlayStation 2, Gamecube, Xbox | SEGA|
+|RoboCop | 2003 | PC, PlayStation 2, Xbox | Titus Software|Titus |
 |Rolling | 2003 | PlayStation 2, Xbox | Rage Software |
-|S.C.A.R. - Squadra Corse Alfa Romeo (AKA Alfa Romeo Racing Italiano) | 2005 | PlayStation 2, Xbox, PC | Black Bean, Milestone|
+|S.C.A.R. - Squadra Corse Alfa Romeo | 2005 | PlayStation 2, Xbox, PC | Black Bean, Milestone|
 |Secret Weapons Over Normandy | 2003 | PlayStation 2, Xbox, PC | Lucas Arts/Totally Games|
-|Shadow the Hedgehog | 2005 | PlayStation 2, GameCube, Xbox, PlayStation 3 | SEGA/Sonic Team USA|
-|Sonic Heroes | 2003 | PlayStation 2, GameCube, Xbox, PC, PlayStation 3 | SEGA/Sonic Team USA|
+|Shadow the Hedgehog | 2005 | PlayStation 2, GameCube, Xbox | SEGA/Sonic Team USA|
+|Sonic Heroes | 2003 | PlayStation 2, GameCube, Xbox, PC | SEGA/Sonic Team USA|
 |SpongeBob SquarePants: Battle for Bikini Bottom | 2003 | GameCube, PlayStation 2, PC, Xbox | THQ, Heavy Iron Studios, Aspyr|
 |Tech Deck: Bare Knuckle Grind | 2005 | Xbox | Visionscape Interactive |
 |Teenage Mutant Ninja Turtles: Mutant Melee | 2005 | GameCube, PlayStation 2, Xbox, PC | Konami|
 |The Incredibles: Rise of the Underminer | 2005 | Mac OS X, GameCube, PlayStation 2, Windows, Xbox | THQ|
 |The Incredibles | 2004 | Mac OS X, GameCube, PlayStation 2, Windows, Xbox | D3 Publisher, Noviy Disk, Snowball.ru, THQ|
-|The SpongeBob SquarePants Movie | 2005 | GameCube, PlayStation 2, PC, Xbox, GBA | THQ, Aspyr, Heavy Iron Studios|
-|The Warriors | 2005 | PlayStation 2, Xbox, PSP, PlayStation 3 | Rockstar Toronto, Rockstar Games|
-|Tony Hawk's Pro Skater 3 | 2001 | GameCube, PlayStation 2, PC, Xbox, PlayStation, GBC, GBA, N64, Mac OS X | Neversoft, Activision|
-| Tony Hawk's Pro Skater 4 | 2002| Gamecube, PlayStation 2, PC, Xbox, PlayStation, GBA, Zodiac, Mac OS X | Neversoft, Activision|
-|Total Overdose | 2005 | PlayStation 2, Xbox, PC | SCI Games|
-|Toxic Grind | 2002 | Xbox, GameCube | THQ, Blue Shift Inc.|
+|The SpongeBob SquarePants Movie | 2005 | GameCube, PlayStation 2, PC, Xbox | THQ, Aspyr, Heavy Iron Studios|
+|The Warriors | 2005 | PlayStation 2, Xbox | Rockstar Toronto, Rockstar Games|
+|Tony Hawk's Pro Skater 3 | 2001 | GameCube, PlayStation 2, PC, Xbox | Neversoft, Activision|
+| Tony Hawk's Pro Skater 4 | 2002| Gamecube, PlayStation 2, PC, Xbox | Neversoft, Activision|
+|Total Overdose | 2005 | PlayStation 2, Xbox, PC| SCI Games|
+|Toxic Grind | 2002 | Xbox| THQ, Blue Shift Inc.|
 |Without Warning | 2005 | PlayStation 2, Xbox | Capcom Entertainment|
-| Yourself!Fitness | 2004 | PlayStation 2, Xbox, PC, Wii | responDESIGN|
+|yourself!Fitness | 2004 | PlayStation 2, Xbox, PC| responDESIGN|
 
 # Unreal Engine 1
 
