@@ -4,7 +4,7 @@ There might also be games which were released for Xbox 360 but not the original 
 
 | Title |
 |-------|
-|Conuter-Strike|
+|Counter-Strike|
 
 # Source Engine
 
@@ -48,7 +48,7 @@ There might also be games which were released for Xbox 360 but not the original 
 |Harry Potter and the Goblet of Fire | 2005 | Nintendo DS, PlayStation 2, PSP, GameCube, Windows, Xbox | Electronic Arts|
 |Harry Potter and the Order of the Phoenix | 2007 | Nintendo DS, PlayStation 2, PSP, Windows, Wii, Xbox | Electronic Arts|
 |Headhunter Redemption | 2004 | PlayStation 2, Xbox | SEGA of America|
-|Hello Kitty: Roller Rescue | 2005 | PlayStation 2, Gamecube, Xbox, PC | XPEC Entertainment|
+|Hello Kitty: Roller Rescue | 2005 | PlayStation 2, GameCube, Xbox, PC | XPEC Entertainment|
 |Kill Switch | 2003 | PlayStation 2, PC, Xbox | Hip Interactive, Namco Hometek|
 |Madagascar | 2005 | GameCube, PlayStation 2, PC, Xbox | Activision Publishing|
 |Manhunt | 2003 | PC, PlayStation 2, Xbox | Rockstar North|
@@ -58,14 +58,14 @@ There might also be games which were released for Xbox 360 but not the original 
 |Mortal Kombat: Deadly Alliance | 2002 | Game Boy Advance, GameCube, PlayStation 2, Xbox | Midway|
 |Mortal Kombat: Deception | 2004 | GameCube, PlayStation 2, Xbox | Midway Home Entertainment|
 |NBA Ballers | 2004 | PlayStation 2, Xbox | Midway, Midway Games|
-|NFL Blitz 20-03 | 2002 | PlayStation 2, Gamecube, Microsoft Xbox | Midway|
+|NFL Blitz 20-03 | 2002 | PlayStation 2, GameCube, Microsoft Xbox | Midway|
 |NRL Rugby League | 2003 | PlayStation 2, PC, Xbox | Tru Blu Entertainment|
 |ObsCure | 2004 | PlayStation 2, Windows, Xbox | DreamCatcher Interactive, MC2 France, MC2-Microïds|
 |Outlaw Golf 2 | 2004 | PlayStation 2, Xbox | Global Star Software|
-|Puyo Pop Fever | 2004 | PlayStation 2, Gamecube, Xbox | SEGA|
+|Puyo Pop Fever | 2004 | PlayStation 2, GameCube, Xbox | SEGA|
 |RoboCop | 2003 | PC, PlayStation 2, Xbox | Titus Software|Titus |
 |Rolling | 2003 | PlayStation 2, Xbox | Rage Software |
-|S.C.A.R. - Squadra Corse Alfa Romeo | 2005 | PlayStation 2, Xbox, PC | Black Bean, Milestone|
+|S.C.A.R. - Squadra Corse Alfa Romeo / Alfa Romeo Racing Italiano | 2005 | PlayStation 2, Xbox, PC | Black Bean, Milestone|
 |Secret Weapons Over Normandy | 2003 | PlayStation 2, Xbox, PC | Lucas Arts/Totally Games|
 |Shadow the Hedgehog | 2005 | PlayStation 2, GameCube, Xbox | SEGA/Sonic Team USA|
 |Sonic Heroes | 2003 | PlayStation 2, GameCube, Xbox, PC | SEGA/Sonic Team USA|
@@ -77,11 +77,11 @@ There might also be games which were released for Xbox 360 but not the original 
 |The SpongeBob SquarePants Movie | 2005 | GameCube, PlayStation 2, PC, Xbox | THQ, Aspyr, Heavy Iron Studios|
 |The Warriors | 2005 | PlayStation 2, Xbox | Rockstar Toronto, Rockstar Games|
 |Tony Hawk's Pro Skater 3 | 2001 | GameCube, PlayStation 2, PC, Xbox | Neversoft, Activision|
-| Tony Hawk's Pro Skater 4 | 2002| Gamecube, PlayStation 2, PC, Xbox | Neversoft, Activision|
+| Tony Hawk's Pro Skater 4 | 2002| GameCube, PlayStation 2, PC, Xbox | Neversoft, Activision|
 |Total Overdose | 2005 | PlayStation 2, Xbox, PC| SCI Games|
 |Toxic Grind | 2002 | Xbox| THQ, Blue Shift Inc.|
 |Without Warning | 2005 | PlayStation 2, Xbox | Capcom Entertainment|
-|yourself!Fitness | 2004 | PlayStation 2, Xbox, PC| responDESIGN|
+|Yourself!Fitness | 2004 | PlayStation 2, Xbox, PC| responDESIGN|
 
 # Unreal Engine 1
 
@@ -103,18 +103,18 @@ There might also be games which were released for Xbox 360 but not the original 
 |2005/10/20 - PC<br>2005/10/26 - Xbox|Land of the Dead: Road to Fiddler's Green| First Person Shooter| Microsoft Windows, Xbox|Brainbox Games|Groove Games|UE2 BUild 2226|
 |2003/11/18|Magic: The Gathering - Battlegrounds| Fighting| Microsoft Windows, Xbox|Secret Level|Atari|Warfare Build 926|
 |2004/10/19 - Xbox<br>2004/10/26 - PC|Men of Valor: Vietnam| First Person Shooter| Microsoft Windows, Xbox|2015, Inc.|Vivendi Universal Games|Warfare Build 926|
-|2006/09/19 - PC<br>2006/09/19 - Xbox<br>2006/09/19 - Xbox 360<br>2006/09/19 - PS2<br>2006/09/19 - PS3<br>2006/09/19 - PSP<br>2006/09/19 - GC<br>2006/11/30 - Wii|Open Season| Action-adventure| Microsoft Windows,<br>Xbox, PlayStation 2,<br>Xbox 360,<br>Gamecube, Wii,<br> PlayStation Portable| Ubisoft Montreal(PC and Consoles),<br>Ubisoft Quebec(PSP)| Ubisoft|Warfare Build 927|
+|2006/09/19 - PC<br>2006/09/19 - Xbox<br>2006/09/19 - Xbox 360<br>2006/09/19 - PS2<br>2006/09/19 - PS3<br>2006/09/19 - PSP<br>2006/09/19 - GC<br>2006/11/30 - Wii|Open Season| Action-adventure| Microsoft Windows,<br>Xbox, PlayStation 2,<br>Xbox 360,<br>GameCube, Wii,<br> PlayStation Portable| Ubisoft Montreal(PC and Consoles),<br>Ubisoft Quebec(PSP)| Ubisoft|Warfare Build 927|
 |2005/05/03|Pariah| First Person Shooter| Microsoft Windows, Xbox| Digital Extremes[<sup>\[Ref\]</sup>](http://web.archive.org/web/20080223094646/http://www.pcauthority.com.au/review.aspx?CIaRID=2691 Pariah - Games - Review - www.pcauthority.com.au)[<sup>\[Ref\]</sup>](http://pc.ign.com/objects/665/665243.html)| Groove Games|UT2003 Build 928 with some UE2.5 code|
 |2004/06/15 - Xbox<br>2004/09/21 - PC|Shadow Ops: Red Mercury| First Person Shooter| Microsoft Windows, Xbox|Zombie Studios|Atari|UE2 Build 2110|
 |2005/03/01|Star Wars: Republic Commando| First Person Shooter| Microsoft Windows, Xbox| LucasArts[<sup>\[Ref\]</sup>](http://pc.ign.com/objects/566/566923.html IGN: Star Wars Republic Commando)</ref>[<sup>\[Ref\]</sup>](http://web.archive.org/web/20060530190850/http://www.gameaxis.com/articles/view.gax?id=530&gid=884)|LucasArts|UE2 Build 2226|
 |2004/05/25|Thief: Deadly Shadows| Stealth| Microsoft Windows, Xbox|Ion Storm|Eidos Interactive|Warfare Build 777|
 |2006/03/09 - Xbox<br>2006/03/28 - PS2|Tom Clancy's Ghost Recon Advanced Warfighter| First Person Shooter| Xbox, PlayStation 2|Ubisoft Shanghai / Ubisoft Paris|Ubisoft|Warfare Build 927|
-|2003/10/28 - Xbox<br>2004/03/23 - PS2<br>2004/06/15 - GC|Tom Clancy's Rainbow Six 3: Raven Shield| First Person Shooter| Xbox, PlayStation 2,<br>Gamecube|Ubisoft Montreal|Ubisoft|Warfare Build 927|
+|2003/10/28 - Xbox<br>2004/03/23 - PS2<br>2004/06/15 - GC|Tom Clancy's Rainbow Six 3: Raven Shield| First Person Shooter| Xbox, PlayStation 2,<br>GameCube|Ubisoft Montreal|Ubisoft|Warfare Build 927|
 |2004/08/04|Tom Clancy's Rainbow Six 3: Black Arrow| First Person Shooter| Xbox|Ubisoft Montreal|Ubisoft|Warfare Build 927|
-|2002/11/17 - Xbox<br>2003/02/19 - PC<br>2003/04/08 - PS2<br>2003/04/10 - GC|Tom Clancy's Splinter Cell| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, Gamecube, OS X|Ubisoft Montreal|Ubisoft|Warfare Build 829|
-|2005/03/28 - PC<br>2005/03/28 - Xbox<br>2005/03/28 - PS2<br>2005/03/31 - GC<br>2008/04/21 - Xbox 360|Tom Clancy's Splinter Cell: Chaos Theory| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, Gamecube,<br>Xbox 360|Ubisoft Montreal - Singleplayer & Co-op mode<br>Ubisoft Annency - Versus mode|Ubisoft|Warfare Build 829 - Singleplayer & Co-op mode<br>UE2 Build 2110 - Versus mode|
-|2006/10/17 - Xbox 360<br>2006/10/24 - Xbox<br>2006/10/24 - PS2<br>2006/10/26 - GC<br>2006/11/07 - PC<br>2007/11/28 - Wii<br>2007/03/30 - PS3|Tom Clancy's Splinter Cell: Double Agent| Stealth|Microsoft Windows,<br> Xbox, PlayStation 2,<br>Xbox 360, PlayStation 3,<br>Gamecube, Wii|Ubisoft Montreal - Offline mode for Xbox, PlayStation 2, GameCube, and Wii versions<br>Ubisoft Shanghai - Offline mode for Xbox 360, PlayStation 3, and PC versions<br>Ubisoft Annency - Online mode for PC, Xbox, Xbox 360, PlayStation 2, and PlayStation 3 version<br>online excluded that GC and Wii versions|Ubisoft|Warfare Build 829 - Offline mode<br>UE2 Build 2110 - Online mode|
-|2004/03/23 - PC<br>2004/03/23 - Xbox<br>2004/06/16 - PS2<br>2004/06/20 - GC|Tom Clancy's Splinter Cell: Pandora Tomorrow| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, Gamecube|Ubisoft Shanghai - Singleplayer mode<br>Ubisoft Annency - Multiplayer mode|Ubisoft|Warfare Build 829 - Singleplayer mode<br>UE2 Build 2110 - Multiplayer mode|
+|2002/11/17 - Xbox<br>2003/02/19 - PC<br>2003/04/08 - PS2<br>2003/04/10 - GC|Tom Clancy's Splinter Cell| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, GameCube, OS X|Ubisoft Montreal|Ubisoft|Warfare Build 829|
+|2005/03/28 - PC<br>2005/03/28 - Xbox<br>2005/03/28 - PS2<br>2005/03/31 - GC<br>2008/04/21 - Xbox 360|Tom Clancy's Splinter Cell: Chaos Theory| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, GameCube,<br>Xbox 360|Ubisoft Montreal - Singleplayer & Co-op mode<br>Ubisoft Annency - Versus mode|Ubisoft|Warfare Build 829 - Singleplayer & Co-op mode<br>UE2 Build 2110 - Versus mode|
+|2006/10/17 - Xbox 360<br>2006/10/24 - Xbox<br>2006/10/24 - PS2<br>2006/10/26 - GC<br>2006/11/07 - PC<br>2007/11/28 - Wii<br>2007/03/30 - PS3|Tom Clancy's Splinter Cell: Double Agent| Stealth|Microsoft Windows,<br> Xbox, PlayStation 2,<br>Xbox 360, PlayStation 3,<br>GameCube, Wii|Ubisoft Montreal - Offline mode for Xbox, PlayStation 2, GameCube, and Wii versions<br>Ubisoft Shanghai - Offline mode for Xbox 360, PlayStation 3, and PC versions<br>Ubisoft Annency - Online mode for PC, Xbox, Xbox 360, PlayStation 2, and PlayStation 3 version<br>online excluded that GC and Wii versions|Ubisoft|Warfare Build 829 - Offline mode<br>UE2 Build 2110 - Online mode|
+|2004/03/23 - PC<br>2004/03/23 - Xbox<br>2004/06/16 - PS2<br>2004/06/20 - GC|Tom Clancy's Splinter Cell: Pandora Tomorrow| Stealth| Microsoft Windows, Xbox,<br>PlayStation 2, GameCube|Ubisoft Shanghai - Singleplayer mode<br>Ubisoft Annency - Multiplayer mode|Ubisoft|Warfare Build 829 - Singleplayer mode<br>UE2 Build 2110 - Multiplayer mode|
 |2003/02/03 - PC<br>2004/02/10 - Xbox|Unreal II: The Awakening| First Person Shooter| Microsoft Windows, Xbox|Legend Entertainment|Atari|Warfare Build 829 - Retail box<br>UE2 Build 2001 - Patch v1403|
 |2002/11/12|Unreal Championship| First Person Shooter| Xbox|Digital Extremes|Atari|UT2003 Build 928|
 |2005/04/18|Unreal Championship 2: The Liandri Conflict| First Person Shooter / Third Person Shooter| Xbox| Epic Games| Midway Games|UE2 build 2227 with some UE2.5 code<br>(UE2X)|
